@@ -18,6 +18,16 @@
       },
       "homepage": "https://github.com/dblock/agent-baby-names",
       "license": "MIT"
+    },
+    {
+      "name": "already-tested",
+      "description": "Lets coding agents add claims of tests they ran locally to pull requests, so CI skips checks that already passed on the same files.",
+      "source": {
+        "source": "github",
+        "repo": "dblock/already-tested"
+      },
+      "homepage": "https://github.com/dblock/already-tested",
+      "license": "MIT"
     }
   ]
 }
