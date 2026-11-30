@@ -1,13 +1,34 @@
+import js from "@eslint/js";
+import json from "@eslint/json";
 import markdown from "@eslint/markdown";
+import globals from "globals";
 import links from "eslint-plugin-markdown-links";
 import unlinked from "eslint-plugin-markdown-links-unlinked";
 import preferences from "eslint-plugin-markdown-preferences";
 import paragraph from "eslint-plugin-markdown-preferences-paragraph";
 import proseSpellcheck from "eslint-plugin-prose-spellcheck";
+import yml from "eslint-plugin-yml";
 
 export default [
   {
-    ignores: ["node_modules/**"],
+    ignores: ["node_modules/**", "package-lock.json"],
+  },
+  {
+    ...js.configs.recommended,
+    files: ["**/*.js"],
+    languageOptions: { globals: globals.node },
+  },
+  {
+    files: ["**/*.json"],
+    plugins: { json },
+    language: "json/json",
+    rules: json.configs.recommended.rules,
+  },
+  ...yml.configs["flat/recommended"],
+  {
+    // GitHub Actions triggers such as `pull_request:` take no settings.
+    files: [".github/workflows/*.yml"],
+    rules: { "yml/no-empty-mapping-value": "off" },
   },
   {
     files: ["**/*.md"],
