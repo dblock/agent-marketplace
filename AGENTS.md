@@ -22,7 +22,7 @@ npm run check-install
 npm run logo    # after changing scripts/logo.js
 ```
 
-`npm run lint` needs [ShellCheck](https://www.shellcheck.net) installed, `npm run validate` needs Claude Code, and `npm run check-install` needs Claude Code, Copilot CLI and the network. It installs each plugin with each CLI in an empty, temporary configuration folder (`CLAUDE_CONFIG_DIR` and `COPILOT_HOME`), so your own configuration is untouched. The tests run the scripts without the network, against stand-ins in `test/bin`: `gh`, and `agent`, which `claude` and `copilot` link to so Claude Code and Copilot CLI get the same stand-in.
+`npm run lint` runs ESLint on JavaScript, JSON, YAML and Markdown, spelling included, and [ShellCheck](https://www.shellcheck.net) on the scripts, so it needs ShellCheck installed; `npm run validate` needs Claude Code, and `npm run check-install` needs Claude Code, Copilot CLI and the network. It installs each plugin with each CLI in an empty, temporary configuration folder (`CLAUDE_CONFIG_DIR` and `COPILOT_HOME`), so your own configuration is untouched. The tests run the scripts without the network, against stand-ins in `test/bin`: `gh`, and `agent`, which `claude` and `copilot` link to so Claude Code and Copilot CLI get the same stand-in.
 
 ## Invariants
 
