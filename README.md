@@ -38,9 +38,10 @@ copilot plugin marketplace update dblock && copilot plugin update agent-baby-nam
 
 ## Plugins
 
-| Plugin                                                         | Description                                                                                                     |
-| -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [agent-baby-names](https://github.com/dblock/agent-baby-names) | Names each new session after the project it works on, using a naming strategy you can choose or write yourself. |
+| Plugin                                                         | Description                                                                                                                         |
+| -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [agent-baby-names](https://github.com/dblock/agent-baby-names) | Names each new session after the project it works on, using a naming strategy you can choose or write yourself.                     |
+| [already-tested](https://github.com/dblock/already-tested)     | Lets coding agents add claims of tests they ran locally to pull requests, so CI skips checks that already passed on the same files. |
 
 ## Contributing
 
