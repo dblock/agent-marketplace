@@ -18,15 +18,15 @@
     "@cspell/dict-en_us": "^4.4.43",
     "@cspell/dict-software-terms": "^5.4.11",
     "@eslint/js": "^10.0.1",
-    "@eslint/json": "^2.1.1",
-    "@eslint/markdown": "^8.0.3",
+    "@eslint/json": "^2.1.2",
+    "@eslint/markdown": "^9.0.0",
     "eslint": "^10.16.0",
-    "eslint-plugin-markdown-links": "^0.9.1",
+    "eslint-plugin-markdown-links": "^0.11.0",
     "eslint-plugin-markdown-links-unlinked": "^0.1.0",
-    "eslint-plugin-markdown-preferences": "^0.43.0",
+    "eslint-plugin-markdown-preferences": "^0.44.0",
     "eslint-plugin-markdown-preferences-paragraph": "^0.3.0",
     "eslint-plugin-prose-spellcheck": "^0.2.0",
     "eslint-plugin-yml": "^3.10.1",
-    "globals": "^17.14.0"
+    "globals": "^17.15.0"
   }
 }
